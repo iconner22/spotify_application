@@ -1,0 +1,5982 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "82c3ca60-3dba-45d8-bc37-2e9233ba8b95")
+	(paper "USLetter")
+	(title_block
+		(title "Spotify \"Desk Thing\" PCB Design")
+		(date "2025-01-02")
+		(company "Ian Conner")
+	)
+	(lib_symbols
+		(symbol "Device:LED"
+			(pin_numbers hide)
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Device:R"
+			(pin_numbers hide)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Device:R_Potentiometer"
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer"
+				(at -2.54 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Potentiometer"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "resistor variable"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_Potentiometer_0_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.143 0) (xy 2.286 0.508) (xy 2.286 -0.508) (xy 1.143 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Display_Character:WC1602A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "DS"
+				(at -5.842 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "WC1602A"
+				(at 5.334 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Display:WC1602A"
+				(at 0 -22.86 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.wincomlcd.com/pdf/WC1602A-SFYLYHTC06.pdf"
+				(at 17.78 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "LCD 16x2 Alphanumeric , 8 bit parallel bus, 5V VDD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "display LCD dot-matrix"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*WC*1602A*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "WC1602A_1_1"
+				(rectangle
+					(start -7.62 17.78)
+					(end 7.62 -17.78)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at 0 -20.32 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "D3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -7.62 0)
+					(length 2.54)
+					(name "D4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -10.16 0)
+					(length 2.54)
+					(name "D5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -12.7 0)
+					(length 2.54)
+					(name "D6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -15.24 0)
+					(length 2.54)
+					(name "D7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "LED(+)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "LED(-)"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 20.32 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 15.24 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 10.16 0)
+					(length 2.54)
+					(name "RS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 12.7 0)
+					(length 2.54)
+					(name "R/W"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 15.24 0)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "D0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "MCU_RaspberryPi_and_Boards:Pico"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at -13.97 27.94 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Pico"
+				(at 0 19.05 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "RPi_Pico:RPi_Pico_SMD_TH"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Pico_0_0"
+				(text "Raspberry Pi Pico"
+					(at 0 21.59 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(symbol "Pico_0_1"
+				(rectangle
+					(start -15.24 26.67)
+					(end 15.24 -26.67)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Pico_1_1"
+				(pin bidirectional line
+					(at -17.78 24.13 0)
+					(length 2.54)
+					(name "GPIO0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 1.27 0)
+					(length 2.54)
+					(name "GPIO7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -1.27 0)
+					(length 2.54)
+					(name "GPIO8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -3.81 0)
+					(length 2.54)
+					(name "GPIO9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -8.89 0)
+					(length 2.54)
+					(name "GPIO10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -11.43 0)
+					(length 2.54)
+					(name "GPIO11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -13.97 0)
+					(length 2.54)
+					(name "GPIO12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -16.51 0)
+					(length 2.54)
+					(name "GPIO13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 -19.05 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -21.59 0)
+					(length 2.54)
+					(name "GPIO14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 21.59 0)
+					(length 2.54)
+					(name "GPIO1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 -24.13 0)
+					(length 2.54)
+					(name "GPIO15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -24.13 180)
+					(length 2.54)
+					(name "GPIO16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -21.59 180)
+					(length 2.54)
+					(name "GPIO17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -19.05 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -16.51 180)
+					(length 2.54)
+					(name "GPIO18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -13.97 180)
+					(length 2.54)
+					(name "GPIO19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -11.43 180)
+					(length 2.54)
+					(name "GPIO20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -8.89 180)
+					(length 2.54)
+					(name "GPIO21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -6.35 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 -3.81 180)
+					(length 2.54)
+					(name "GPIO22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 19.05 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 -1.27 180)
+					(length 2.54)
+					(name "RUN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 1.27 180)
+					(length 2.54)
+					(name "GPIO26_ADC0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 3.81 180)
+					(length 2.54)
+					(name "GPIO27_ADC1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 6.35 180)
+					(length 2.54)
+					(name "AGND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 8.89 180)
+					(length 2.54)
+					(name "GPIO28_ADC2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 11.43 180)
+					(length 2.54)
+					(name "ADC_VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 13.97 180)
+					(length 2.54)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 17.78 16.51 180)
+					(length 2.54)
+					(name "3V3_EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 17.78 19.05 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 21.59 180)
+					(length 2.54)
+					(name "VSYS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 16.51 0)
+					(length 2.54)
+					(name "GPIO2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 24.13 180)
+					(length 2.54)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -2.54 -29.21 90)
+					(length 2.54)
+					(name "SWCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -29.21 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 2.54 -29.21 90)
+					(length 2.54)
+					(name "SWDIO"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 13.97 0)
+					(length 2.54)
+					(name "GPIO3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 11.43 0)
+					(length 2.54)
+					(name "GPIO4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 8.89 0)
+					(length 2.54)
+					(name "GPIO5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 6.35 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -17.78 3.81 0)
+					(length 2.54)
+					(name "GPIO6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Switch:SW_Push_Dual_x2"
+			(pin_names
+				(offset 1.016) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push_Dual_x2"
+				(at 0 -1.524 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Push button switch, generic, separate symbols, four pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_Push_Dual_x2_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Push_Dual_x2_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "SW_Push_Dual_x2_2_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 22.86 191.77)
+		(uuid "13e873ea-4328-43c3-af6a-6d32a5d972af")
+	)
+	(no_connect
+		(at 120.65 170.18)
+		(uuid "1d689e1b-4cc0-4740-939e-f5db5f6c60b2")
+	)
+	(no_connect
+		(at 80.01 191.77)
+		(uuid "206344bb-e5f9-497e-80a4-21d9a52edc6a")
+	)
+	(no_connect
+		(at 62.23 82.55)
+		(uuid "2aaa10da-7351-4e9a-96e1-3aab95b31f37")
+	)
+	(no_connect
+		(at 62.23 90.17)
+		(uuid "2aaca63e-92a9-4cf8-848a-ea33d3bdd2d0")
+	)
+	(no_connect
+		(at 49.53 191.77)
+		(uuid "38e46dcc-9280-4d4b-a9d7-d7d22254cf60")
+	)
+	(no_connect
+		(at 54.61 191.77)
+		(uuid "3e0ca356-dd15-4fac-ac70-ea8e86297150")
+	)
+	(no_connect
+		(at 62.23 69.85)
+		(uuid "3e847aad-dc10-42bc-bb37-ffe7b59bc998")
+	)
+	(no_connect
+		(at 36.83 134.62)
+		(uuid "423d00b0-250f-4dbb-816d-ca5be69d9354")
+	)
+	(no_connect
+		(at 62.23 85.09)
+		(uuid "55ce39a4-f297-42b3-86c1-42a87b655f14")
+	)
+	(no_connect
+		(at 62.23 87.63)
+		(uuid "59105928-ff94-42ab-aa3f-d75183fb21e4")
+	)
+	(no_connect
+		(at 62.23 100.33)
+		(uuid "5fc409c8-146e-47d4-8282-61819a8ca6ae")
+	)
+	(no_connect
+		(at 62.23 80.01)
+		(uuid "68115e64-b8e9-4845-bee2-49b34744f34a")
+	)
+	(no_connect
+		(at 102.87 172.72)
+		(uuid "69796b70-fe06-4ced-83fe-194a12560e81")
+	)
+	(no_connect
+		(at 39.37 191.77)
+		(uuid "69a8b86a-8881-4adb-b24b-9dd40f8f8981")
+	)
+	(no_connect
+		(at 33.02 191.77)
+		(uuid "6a797704-5383-4858-9b71-1c760fa956c1")
+	)
+	(no_connect
+		(at 46.99 120.65)
+		(uuid "6aa5f646-a45a-484e-9c81-b700f7996cd8")
+	)
+	(no_connect
+		(at 64.77 191.77)
+		(uuid "6f9fc799-c572-440b-ba8b-28936f8e4be1")
+	)
+	(no_connect
+		(at 62.23 55.88)
+		(uuid "707950a7-27ad-449f-a958-733b0e06714f")
+	)
+	(no_connect
+		(at 62.23 95.25)
+		(uuid "79d91680-4335-435a-9197-1ff4ec657a37")
+	)
+	(no_connect
+		(at 92.71 172.72)
+		(uuid "79fb9525-7466-4524-8ab3-a410f390cfd2")
+	)
+	(no_connect
+		(at 26.67 113.03)
+		(uuid "7cf24d9e-6f61-4895-8715-9efee37723f0")
+	)
+	(no_connect
+		(at 41.91 120.65)
+		(uuid "835bc7a6-daf0-447a-b7d4-00a28d0b03b7")
+	)
+	(no_connect
+		(at 41.91 134.62)
+		(uuid "88f95514-6872-4481-9840-779d97115986")
+	)
+	(no_connect
+		(at 133.35 157.48)
+		(uuid "8972116d-6bd4-47ef-94e2-52f906a9552a")
+	)
+	(no_connect
+		(at 69.85 191.77)
+		(uuid "9972bdbd-9ee4-4571-8639-a0199a39e7c3")
+	)
+	(no_connect
+		(at 130.81 170.18)
+		(uuid "a31bd5a7-f7a4-4def-b6e2-bf860aa0751d")
+	)
+	(no_connect
+		(at 107.95 157.48)
+		(uuid "a4a066a5-f6e4-40a3-9bd6-4439e6ae848a")
+	)
+	(no_connect
+		(at 62.23 74.93)
+		(uuid "bd0e0a8a-832e-4396-aa16-67d798be5d36")
+	)
+	(no_connect
+		(at 72.39 55.88)
+		(uuid "be91f768-4bad-441d-955f-37f47aec9cb1")
+	)
+	(no_connect
+		(at 44.45 134.62)
+		(uuid "c53d3201-640e-4ce2-91d8-eabd09bacb61")
+	)
+	(no_connect
+		(at 62.23 102.87)
+		(uuid "c6713459-d3c2-4a33-bcea-c8ccc9a37478")
+	)
+	(no_connect
+		(at 62.23 77.47)
+		(uuid "d3c38674-b533-4a7a-ac09-e80eaf2174a5")
+	)
+	(no_connect
+		(at 118.11 157.48)
+		(uuid "e3fab427-631d-455c-9ab6-f0e8b4d6b320")
+	)
+	(no_connect
+		(at 26.67 115.57)
+		(uuid "ee1cc7d4-fed1-4542-be82-eefc457a780a")
+	)
+	(no_connect
+		(at 143.51 157.48)
+		(uuid "fa83d555-a3e3-480b-8c77-f09a4daf7dd5")
+	)
+	(no_connect
+		(at 39.37 134.62)
+		(uuid "fecfbe69-939a-435a-99d7-ea946c2f9726")
+	)
+	(wire
+		(pts
+			(xy 109.22 182.88) (xy 113.03 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01bafcd3-9b33-47d0-bb6c-5dcc54523709")
+	)
+	(wire
+		(pts
+			(xy 116.84 173.99) (xy 116.84 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "032fe038-ebd8-4dff-9a3a-ffc22890eb81")
+	)
+	(wire
+		(pts
+			(xy 31.75 132.08) (xy 31.75 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0afdeff4-65d8-41eb-a8e8-3dd6be59282d")
+	)
+	(wire
+		(pts
+			(xy 62.23 97.79) (xy 68.58 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c8b3c0b-1a93-409a-8437-89acb4271c62")
+	)
+	(wire
+		(pts
+			(xy 133.35 173.99) (xy 133.35 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17f244e2-e655-486a-a316-b72f702eec7b")
+	)
+	(wire
+		(pts
+			(xy 22.86 110.49) (xy 26.67 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c024d93-f8de-4067-b4e5-f0327b34c444")
+	)
+	(wire
+		(pts
+			(xy 20.32 82.55) (xy 26.67 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e1903cd-3180-4d91-b0b7-79ad08f2774f")
+	)
+	(wire
+		(pts
+			(xy 29.21 129.54) (xy 29.21 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22dd8a03-166c-4ea8-ad34-30038c8457f0")
+	)
+	(wire
+		(pts
+			(xy 20.32 92.71) (xy 26.67 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2355ed6e-9824-410e-b0f5-9dd96cf38fb3")
+	)
+	(wire
+		(pts
+			(xy 80.01 184.15) (xy 80.01 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25e7679a-704b-49f8-81a0-9892cd611e41")
+	)
+	(wire
+		(pts
+			(xy 20.32 77.47) (xy 26.67 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "287ef685-b65e-49b7-9843-204af2d85a25")
+	)
+	(wire
+		(pts
+			(xy 21.59 129.54) (xy 26.67 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b417fa1-7ffb-4ec3-88cb-344b3a0c9348")
+	)
+	(wire
+		(pts
+			(xy 124.46 196.85) (xy 124.46 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30fcb26b-058b-45fe-b5c2-df3f49f086cb")
+	)
+	(wire
+		(pts
+			(xy 20.32 90.17) (xy 26.67 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3189609d-e140-4502-8b8a-26f95a3bc7a4")
+	)
+	(wire
+		(pts
+			(xy 124.46 193.04) (xy 125.73 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31e48b30-d343-4428-b90f-63781f8f4445")
+	)
+	(wire
+		(pts
+			(xy 143.51 173.99) (xy 143.51 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "321dbd66-47b4-42cb-a0ab-8a83fa5947e0")
+	)
+	(wire
+		(pts
+			(xy 33.02 186.69) (xy 33.02 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "335e7cb1-10a0-4043-8a30-51f66cc0e4cc")
+	)
+	(wire
+		(pts
+			(xy 52.07 130.81) (xy 52.07 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35e064a7-9c47-421d-b2c3-82292a95f8cb")
+	)
+	(wire
+		(pts
+			(xy 72.39 161.29) (xy 72.39 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39f8232c-d434-4176-97c3-7523d9edc92c")
+	)
+	(wire
+		(pts
+			(xy 72.39 149.86) (xy 72.39 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "454c52a2-bec7-4833-8e07-1af98a362ca1")
+	)
+	(wire
+		(pts
+			(xy 22.86 186.69) (xy 22.86 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47bc3bb8-b169-48db-8783-3888ebbb1c3b")
+	)
+	(wire
+		(pts
+			(xy 22.86 97.79) (xy 26.67 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e9df8e6-f2a6-42d9-b539-d4b9925b18cf")
+	)
+	(wire
+		(pts
+			(xy 20.32 107.95) (xy 26.67 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fdbcb36-d07a-48c2-baae-37ffd9568c87")
+	)
+	(wire
+		(pts
+			(xy 20.32 105.41) (xy 26.67 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57eb1e53-2e07-48d2-9cbe-2904f9235cce")
+	)
+	(wire
+		(pts
+			(xy 110.49 196.85) (xy 110.49 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59ad9979-9def-4e7b-88b8-593e6640a5bb")
+	)
+	(wire
+		(pts
+			(xy 62.23 67.31) (xy 67.31 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce6e6b4-2b17-4c56-9c4f-2e4b7790f3ce")
+	)
+	(wire
+		(pts
+			(xy 93.98 182.88) (xy 97.79 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6043a693-40c7-4fab-a59c-b8ac7b75406c")
+	)
+	(wire
+		(pts
+			(xy 20.32 67.31) (xy 26.67 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b02761e-83b9-4872-967a-7a3edad93922")
+	)
+	(wire
+		(pts
+			(xy 135.89 182.88) (xy 139.7 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77413348-fc40-43fb-9043-d93ab298d29f")
+	)
+	(wire
+		(pts
+			(xy 106.68 173.99) (xy 106.68 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78868068-a43a-4fa9-8acb-9b5faa3a748f")
+	)
+	(wire
+		(pts
+			(xy 95.25 193.04) (xy 97.79 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7edd4316-fa3b-436a-931d-ee0ac1a8051a")
+	)
+	(wire
+		(pts
+			(xy 64.77 186.69) (xy 64.77 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "835bcf5b-0815-4443-b957-d6e2e00b9738")
+	)
+	(wire
+		(pts
+			(xy 46.99 157.48) (xy 46.99 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85782d19-54de-4789-8475-9f9b77e5c583")
+	)
+	(wire
+		(pts
+			(xy 20.32 74.93) (xy 26.67 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "860e62a7-b1f4-4e17-8301-5cfa7d97a76b")
+	)
+	(wire
+		(pts
+			(xy 20.32 102.87) (xy 26.67 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89be1fa4-328c-4414-9009-a97757f14edd")
+	)
+	(wire
+		(pts
+			(xy 120.65 182.88) (xy 120.65 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b1d98be-610e-426e-9b3f-c58931b8d025")
+	)
+	(wire
+		(pts
+			(xy 102.87 166.37) (xy 102.87 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8db985f4-3d36-4316-b25a-f37bbd485747")
+	)
+	(wire
+		(pts
+			(xy 138.43 193.04) (xy 139.7 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90f5bca3-763f-4880-9784-6714ce6328a2")
+	)
+	(wire
+		(pts
+			(xy 20.32 95.25) (xy 26.67 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92d30a9a-cd6d-43b6-8bce-dc217b561f87")
+	)
+	(wire
+		(pts
+			(xy 130.81 166.37) (xy 130.81 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cffa6d0-66bf-4d51-9476-4090968332e4")
+	)
+	(wire
+		(pts
+			(xy 22.86 72.39) (xy 26.67 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a33f0df8-e49e-49a3-8294-f938b6750a37")
+	)
+	(wire
+		(pts
+			(xy 49.53 184.15) (xy 49.53 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a79414a8-815c-4ebd-ba4e-e858c1e1f7e5")
+	)
+	(wire
+		(pts
+			(xy 20.32 100.33) (xy 26.67 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9be65ca-84e2-4b7d-8fed-6424e358601a")
+	)
+	(wire
+		(pts
+			(xy 49.53 62.23) (xy 50.8 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4a50abb-f9c0-4265-8a81-7338dee90bc5")
+	)
+	(wire
+		(pts
+			(xy 21.59 154.94) (xy 21.59 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5d2eb2a-0d4c-488e-aa84-e8d091757c2c")
+	)
+	(wire
+		(pts
+			(xy 110.49 193.04) (xy 113.03 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b664b8b0-c2ec-4cab-a4d8-309ac3276ba5")
+	)
+	(wire
+		(pts
+			(xy 92.71 166.37) (xy 92.71 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc5c4d22-d7a2-4df1-9655-7a83f589f67e")
+	)
+	(wire
+		(pts
+			(xy 120.65 166.37) (xy 120.65 163.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c003b329-23e3-4c93-834a-7d5ad3cf1188")
+	)
+	(wire
+		(pts
+			(xy 39.37 184.15) (xy 39.37 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c006421d-3c23-4104-ab98-5ea63f3ebd6c")
+	)
+	(wire
+		(pts
+			(xy 133.35 182.88) (xy 133.35 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c039ba81-77fb-4290-b907-8ac0116393dd")
+	)
+	(wire
+		(pts
+			(xy 138.43 196.85) (xy 138.43 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca30e096-9b03-4d66-9340-28dfdfe4dda2")
+	)
+	(wire
+		(pts
+			(xy 95.25 196.85) (xy 95.25 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cabdf602-4b66-465b-81e2-94ef16eb13c3")
+	)
+	(wire
+		(pts
+			(xy 54.61 186.69) (xy 54.61 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caeafa36-1b56-468e-a38d-4354ded24a81")
+	)
+	(wire
+		(pts
+			(xy 57.15 154.94) (xy 68.58 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc3f1bf3-d0a8-41dd-9d2d-6d5c9ef49435")
+	)
+	(wire
+		(pts
+			(xy 58.42 134.62) (xy 57.15 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc4fd7dd-1128-4d3a-b040-0f17f45a99cb")
+	)
+	(wire
+		(pts
+			(xy 20.32 87.63) (xy 26.67 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce1ab65b-4209-47cc-9f8d-01f8552dd745")
+	)
+	(wire
+		(pts
+			(xy 20.32 80.01) (xy 26.67 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce278083-f327-425e-b6a5-502136f050a1")
+	)
+	(wire
+		(pts
+			(xy 147.32 182.88) (xy 147.32 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8c1005c-d800-4ff2-8574-804e25417b2a")
+	)
+	(wire
+		(pts
+			(xy 54.61 133.35) (xy 54.61 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddc135ec-1d27-4ca7-9c5c-aac8178bdca2")
+	)
+	(wire
+		(pts
+			(xy 123.19 182.88) (xy 125.73 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dffd15fb-79fe-4f4e-a7d3-d57020fd1f4f")
+	)
+	(wire
+		(pts
+			(xy 26.67 129.54) (xy 26.67 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0366160-7c36-4981-ba65-d95d5b282bea")
+	)
+	(wire
+		(pts
+			(xy 49.53 59.69) (xy 49.53 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8047f51-0b3b-4467-bb51-e1688d1bd0ba")
+	)
+	(wire
+		(pts
+			(xy 69.85 184.15) (xy 69.85 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb6a2bf8-f0fe-4fd1-8131-3c9cbb4548fc")
+	)
+	(wire
+		(pts
+			(xy 22.86 85.09) (xy 26.67 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3dcddba-e0c9-453c-8fa5-39c476f4d3dd")
+	)
+	(wire
+		(pts
+			(xy 20.32 69.85) (xy 26.67 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc056be2-cb6b-4e32-8674-db6c7407223b")
+	)
+	(wire
+		(pts
+			(xy 105.41 182.88) (xy 105.41 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe9d9d70-3744-4aba-b0d3-b9438852bd95")
+	)
+	(rectangle
+		(start 19.685 170.18)
+		(end 85.09 197.485)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 0dc94364-0401-4918-9099-7677c1318e27)
+	)
+	(rectangle
+		(start 14.478 45.72)
+		(end 153.162 201.422)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 21249b35-2e41-4a33-909f-736f30e4f84c)
+	)
+	(rectangle
+		(start 19.685 127)
+		(end 85.09 165.735)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 4401303c-433b-4f9c-bb80-7b8e287c8499)
+	)
+	(rectangle
+		(start 91.44 150.495)
+		(end 147.955 197.485)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 4d38737e-ff50-4bac-8de0-2a5260429f4d)
+	)
+	(rectangle
+		(start 19.685 52.07)
+		(end 74.93 125.095)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 6eebf598-e375-46a3-80fc-dfdfebbd4e11)
+	)
+	(text "Pico 2 W"
+		(exclude_from_sim no)
+		(at 26.924 55.372 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "427d1c1e-de06-44a7-a0d2-59a715aae705")
+	)
+	(text "Playback Control\nButtons"
+		(exclude_from_sim no)
+		(at 20.066 173.228 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "50fb7bab-b408-4363-bb5e-9986e6820dff")
+	)
+	(text "Spotify \"Desk Thing\" Schematic"
+		(exclude_from_sim no)
+		(at 34.544 49.276 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "99cde489-43f7-4112-bd9d-baa8e043b8ac")
+	)
+	(text "Playlist Control\nButtons"
+		(exclude_from_sim no)
+		(at 92.456 153.67 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "da38757b-8b78-4883-91ae-b31ef5b38744")
+	)
+	(text "16x2 LCD Display"
+		(exclude_from_sim no)
+		(at 31.75 163.576 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "fe8738d5-8b27-4cd7-9dca-061b854036ec")
+	)
+	(label "GND"
+		(at 49.53 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0476a0c1-e362-410d-bda3-87a4e7c444f0")
+	)
+	(label "LCD_RS"
+		(at 52.07 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0555a342-72c8-4331-bca0-128c153390a8")
+	)
+	(label "PL{slash}PA"
+		(at 20.32 90.17 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0661f6f2-2d4b-45de-b329-1f126a237b2e")
+	)
+	(label "PL2"
+		(at 20.32 102.87 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0bfd0835-9ab7-49d7-8827-42c6af16bb4f")
+	)
+	(label "PL1"
+		(at 20.32 100.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e0c05b7-c0ec-4e84-aa53-1a681a8ea760")
+	)
+	(label "PL3_LED"
+		(at 62.23 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f469b29-90ca-49cd-82ac-36ae399dcc1e")
+	)
+	(label "GND"
+		(at 80.01 184.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "196fcae2-d9e3-4520-a57d-0c914a4647d7")
+	)
+	(label "RESET"
+		(at 60.96 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a3ee8bf-8978-457e-ac39-d477852c37f2")
+	)
+	(label "GND"
+		(at 62.23 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2ada3d7d-2122-41e8-b269-f6bd754a08a5")
+	)
+	(label "PREV"
+		(at 20.32 87.63 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2be0da71-6a70-462a-aa4d-21ee9522b433")
+	)
+	(label "PL3"
+		(at 20.32 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2e43ee80-527a-4b7a-8f64-dad2e0366d8c")
+	)
+	(label "PL2_LED"
+		(at 62.23 113.03 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "326eb8dc-5fc5-4109-bba9-4928d8c0521d")
+	)
+	(label "GND"
+		(at 21.59 154.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3923ce11-5235-47f2-8c56-300c11a45070")
+	)
+	(label "PL_SET"
+		(at 20.32 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3db758de-da59-4b2c-8b4a-6d05bb2b3129")
+	)
+	(label "LCD_D6"
+		(at 20.32 80.01 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3faf15ea-d63f-4f70-9554-167a9b34b3c4")
+	)
+	(label "RESET"
+		(at 62.23 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "401df414-8cc0-40a8-b3d4-171302b7e5f0")
+	)
+	(label "GND"
+		(at 135.89 182.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44cee72b-a7ea-4ced-82c0-a6e77c954efe")
+	)
+	(label "LCD_D4"
+		(at 34.29 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45173283-ff32-424e-8c4d-5d60ca14b225")
+	)
+	(label "GND"
+		(at 22.86 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "452424ac-2e7c-4538-965b-5f732a9e9ba8")
+	)
+	(label "GND"
+		(at 22.86 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "45e3a92d-8ccf-43fc-9b9a-e98a20ea02d9")
+	)
+	(label "PL2_LED"
+		(at 110.49 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "46df3a41-6845-4613-8c6a-22ffcd5ad30a")
+	)
+	(label "PL1_LED"
+		(at 95.25 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ae93b37-e93c-42da-ba52-db7f9f6270bc")
+	)
+	(label "PL2"
+		(at 106.68 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f971829-9071-4dfa-9aed-c2c23e1e2da7")
+	)
+	(label "5V"
+		(at 72.39 161.29 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "50a657cf-df31-4a72-a1c6-692eb8c582b9")
+	)
+	(label "GND"
+		(at 93.98 182.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "512fce4f-9686-4da0-a6a1-0d33555c6cdf")
+	)
+	(label "GND"
+		(at 123.19 182.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "546d8857-d56e-40e5-aabd-febeb530a507")
+	)
+	(label "LCD_D7"
+		(at 20.32 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55956154-91e4-498e-a81e-4efed83992e5")
+	)
+	(label "LCD_D5"
+		(at 20.32 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "57d7ba37-87b6-4adf-9541-60b4b82c6dfe")
+	)
+	(label "PL_SET"
+		(at 133.35 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61207a45-4fe9-4828-877b-abb51a4c2d16")
+	)
+	(label "PL1_LED"
+		(at 62.23 115.57 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "65b27942-7dfa-4db5-b5d3-0928b1f7e030")
+	)
+	(label "GND"
+		(at 49.53 184.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6f7358c6-df92-413f-9db9-09679bce5b61")
+	)
+	(label "NEXT"
+		(at 20.32 92.71 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "70350537-3fd3-4847-beef-9a0e729b1f05")
+	)
+	(label "GND"
+		(at 102.87 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "752ce3f5-2030-413e-a063-1dbe9436bc69")
+	)
+	(label "PL1"
+		(at 92.71 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "76238a15-bfb0-4cae-b344-90079aebd21e")
+	)
+	(label "GND"
+		(at 62.23 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78bcda6b-9f3f-4f1b-8efa-25855172e65c")
+	)
+	(label "GND"
+		(at 22.86 110.49 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "78ccf9fc-9c96-4d7d-b86a-2e324352b2d9")
+	)
+	(label "GND"
+		(at 130.81 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "791e8a19-4a77-4a22-961c-8389f2299a50")
+	)
+	(label "GND"
+		(at 63.5 97.79 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "799436fe-aff9-4ca3-bb2f-07bc696f8d52")
+	)
+	(label "NEXT"
+		(at 54.61 186.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7d2dd328-373b-4981-a2d4-9bab58fa5462")
+	)
+	(label "GND"
+		(at 22.86 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ff55f77-d31a-4dff-add1-0c7350792eab")
+	)
+	(label "GND"
+		(at 54.61 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80883ce9-07e8-4060-9539-dffc7f16af5e")
+	)
+	(label "5V"
+		(at 63.5 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "878fc523-9c8e-4117-b3af-d3fd9321c734")
+	)
+	(label "5V"
+		(at 62.23 144.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8d3f27e1-26b4-4c29-8d31-a32c833102ec")
+	)
+	(label "GND"
+		(at 44.45 120.65 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "90aaa488-05f8-489e-a3d0-b485606326e3")
+	)
+	(label "GND"
+		(at 116.84 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "91244d77-2aaf-4659-beb9-6177e711858e")
+	)
+	(label "PL3"
+		(at 120.65 166.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "95cab210-7ae3-42e7-a647-744d955c305b")
+	)
+	(label "LCD_D7"
+		(at 21.59 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "99c50379-e0f8-4cd3-8d53-0b9d1b097a1a")
+	)
+	(label "GND"
+		(at 33.02 186.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9f04e2f6-02b6-4d83-a4ae-4658c31e7cc0")
+	)
+	(label "PREV"
+		(at 22.86 186.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fd0231b-b2f7-4169-b196-f961dfa10c8b")
+	)
+	(label "SET_LED"
+		(at 138.43 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a3383b36-3dfb-442b-bac9-0bb54198125e")
+	)
+	(label "LCD_D6"
+		(at 29.21 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "afd42fb9-4f5b-4aae-ad7a-a2d32bf34a95")
+	)
+	(label "GND"
+		(at 64.77 186.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b01418f5-e282-4dbe-a3dd-f8bb9dd4040c")
+	)
+	(label "LCD_D5"
+		(at 31.75 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b70a1b21-3432-4925-8ef4-4bb1614b9bd9")
+	)
+	(label "PL3_LED"
+		(at 124.46 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7a5790c-beb3-48aa-94d1-a45e951ec8ca")
+	)
+	(label "LCD_EN"
+		(at 58.42 134.62 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8e924ec-2054-4fbb-81da-986cb1f712dd")
+	)
+	(label "LCD_D4"
+		(at 20.32 74.93 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd9f7646-01d8-47e9-b582-48681be9eeb8")
+	)
+	(label "5V"
+		(at 49.53 154.94 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bf6aa9bb-91c5-42ed-8359-17beada09d8f")
+	)
+	(label "SHUFF"
+		(at 20.32 95.25 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bfc50d4d-2e92-4b57-9e90-5f60430b78b6")
+	)
+	(label "PL{slash}PA"
+		(at 39.37 184.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4edd800-d0b4-4752-a59d-9ca1663dfcea")
+	)
+	(label "GND"
+		(at 143.51 173.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9a3a1d4-a8b4-4e62-97fb-d53274d2fa5c")
+	)
+	(label "GND"
+		(at 46.99 157.48 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "de022869-b67b-436f-bd77-ab46f4205d1a")
+	)
+	(label "GND"
+		(at 109.22 182.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4bfd994-ec27-4d18-ac1c-76c5e2b4ddf8")
+	)
+	(label "SHUFF"
+		(at 69.85 184.15 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e73eb35b-88d2-46ae-8ea6-c37fd72894e8")
+	)
+	(label "SET_LED"
+		(at 62.23 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7830da6-511c-4a52-afba-fd33e43dfc1f")
+	)
+	(label "GND"
+		(at 72.39 149.86 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fb311222-0c64-4a4e-8a6f-e92daafe2c55")
+	)
+	(label "LCD_EN"
+		(at 20.32 69.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd3952f9-89e8-42d2-acd4-6002f63d15e3")
+	)
+	(label "LCD_RS"
+		(at 20.32 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fd4d723a-aefe-48f0-88a8-71d98f671c99")
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 97.79 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "01343d40-5cb0-4440-893e-04911268fbb3")
+		(property "Reference" "SW8"
+			(at 97.536 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P1"
+			(at 96.266 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 97.79 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 97.79 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405ee7")
+		)
+		(pin "1"
+			(uuid "a9c27d04-5380-4eee-8b12-bdac208592cf")
+		)
+		(pin "2"
+			(uuid "57587ce9-cde0-42c3-b7ae-208437e8af44")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f145")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 55.88 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01724740-12b9-4294-8fbe-8ba28f570f20")
+		(property "Reference" "SW10"
+			(at 55.88 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RST"
+			(at 55.88 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 55.88 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 55.88 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 55.88 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405ee8")
+		)
+		(pin "1"
+			(uuid "40ec4535-c874-4424-901c-4bd30a09f6f3")
+		)
+		(pin "2"
+			(uuid "5a1d19b9-48b8-4503-90ef-c3a44a293a50")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f146")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 44.45 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07737c57-db8b-485b-860d-97e0dfb549a0")
+		(property "Reference" "SW9"
+			(at 44.45 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause"
+			(at 44.45 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 44.45 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 44.45 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405ee9")
+		)
+		(pin "1"
+			(uuid "a8f3c0f3-d22f-4cc5-a7a2-61d010becd9c")
+		)
+		(pin "2"
+			(uuid "50279eaa-0488-464c-8e4b-470ecda0a3d9")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f147")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 129.54 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15c4ce5f-d917-418f-a8f2-54f32d84d5d5")
+		(property "Reference" "D3"
+			(at 128.27 177.546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 128.27 180.086 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 129.54 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 129.54 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2fc7610f-e4ca-4052-90e8-89ef855858d5")
+		)
+		(pin "2"
+			(uuid "1926c5c0-860d-42ea-826e-c5a5bf9a83e1")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 68.58 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1c144282-5df3-40f0-8518-8ab0c51b5c25")
+		(property "Reference" "#FLG02"
+			(at 68.58 95.885 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 69.596 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 68.58 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 68.58 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 68.58 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1e2ad7fa-74be-4ed7-95a0-4bc71db601e8")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 74.93 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1fd8774e-3452-4ef9-983a-8a5b4b29bcd0")
+		(property "Reference" "SW4"
+			(at 74.93 173.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Shuffle"
+			(at 74.93 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 74.93 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 74.93 181.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eea")
+		)
+		(pin "1"
+			(uuid "c0909cbb-3490-4948-81d0-cb6841a8a787")
+		)
+		(pin "2"
+			(uuid "5408f674-04d3-4401-aefd-2120cec37528")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f148")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 125.73 163.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "27760992-1abc-49c1-b5df-043fcc178978")
+		(property "Reference" "SW6"
+			(at 125.222 159.258 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P3"
+			(at 124.206 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 125.73 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 125.73 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eeb")
+		)
+		(pin "1"
+			(uuid "67b8d85b-5891-4f11-a242-21c7d18e8d08")
+		)
+		(pin "2"
+			(uuid "816b1d15-0fa3-4455-91da-3e0e108f85eb")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f149")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 27.94 191.77 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "43e7955d-4825-4da7-95e4-d766be829347")
+		(property "Reference" "SW1"
+			(at 28.448 193.294 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Prev"
+			(at 28.448 195.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 27.94 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eec")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a59")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26cf")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f14a")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW1")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 116.84 193.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "47509088-cded-4a14-91b2-0e4e96ca528c")
+		(property "Reference" "R2"
+			(at 111.76 189.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 111.76 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 116.84 191.262 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 116.84 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "66657d2e-ee72-47b6-9d5f-a121605b018a")
+		)
+		(pin "2"
+			(uuid "e8704afd-c6a4-46c2-87c5-39e2515057b8")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 59.69 191.77 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4b2e5d1d-4c51-4f32-9bbe-9fbe0b2052d2")
+		(property "Reference" "SW3"
+			(at 60.198 193.294 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Next"
+			(at 60.198 195.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 59.69 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 59.69 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 59.69 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "e809bc75-744c-4c6f-86ab-21aa029ae66b")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5a")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d0")
+		)
+		(pin "4"
+			(uuid "3fc36d0e-21f2-49ef-8503-f828d5fdbfc6")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW3")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 143.51 193.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bf6ee18-7e6c-4d17-b886-98f93a903ca2")
+		(property "Reference" "R4"
+			(at 139.446 189.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 139.446 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 143.51 191.262 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 143.51 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 143.51 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c06ab931-5736-46b5-a121-44ae913f7581")
+		)
+		(pin "2"
+			(uuid "3b7a6d47-31ce-4318-a50e-2b42b12451a7")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 59.69 184.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5c856421-26ef-43bb-adfa-d86e421cf7b2")
+		(property "Reference" "SW3"
+			(at 59.69 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Next"
+			(at 59.69 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 59.69 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 59.69 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 59.69 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eed")
+		)
+		(pin "1"
+			(uuid "8412f0c1-d284-4643-9278-54eaf0704118")
+		)
+		(pin "2"
+			(uuid "3374b568-ae7e-4561-ba50-241969e8bdb2")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f14b")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Display_Character:WC1602A")
+		(at 41.91 144.78 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "679e0f92-1299-4e74-96ad-46ea1cb7ca11")
+		(property "Reference" "DS1"
+			(at 69.85 138.4614 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "16x2 LCD Display"
+			(at 69.85 141.0014 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Display:WC1602A"
+			(at 19.05 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.wincomlcd.com/pdf/WC1602A-SFYLYHTC06.pdf"
+			(at 41.91 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "LCD 16x2 Alphanumeric , 8 bit parallel bus, 5V VDD"
+			(at 41.91 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "b78785a5-d066-451d-bb58-2eca45ea128a")
+		)
+		(pin "7"
+			(uuid "bf20483e-77a4-423c-bf76-3a7182ba5fd2")
+		)
+		(pin "5"
+			(uuid "8ba93582-ed2c-40d1-a2cf-f1a33183f805")
+		)
+		(pin "4"
+			(uuid "0179365a-6588-40dd-a4da-da47760149ee")
+		)
+		(pin "16"
+			(uuid "d52a7b26-735b-4ebe-867f-1aa79375bfa8")
+		)
+		(pin "13"
+			(uuid "c3bcc8c4-e53b-423b-a5c7-e84e649c754d")
+		)
+		(pin "1"
+			(uuid "519549b3-e2cd-4717-b0ed-8395ef593603")
+		)
+		(pin "9"
+			(uuid "c276e02b-87c9-4b1b-9dbe-9b6188d4ee75")
+		)
+		(pin "12"
+			(uuid "04104d82-4516-4fc4-adf9-8a59a02b08b3")
+		)
+		(pin "15"
+			(uuid "99dd0eb7-8ec6-47bf-8bab-e73cfcf1fe85")
+		)
+		(pin "3"
+			(uuid "ad77ce2d-9216-449f-ac42-158d88acba00")
+		)
+		(pin "8"
+			(uuid "f2ef0a8f-bab5-46c9-90c8-27ce45b54833")
+		)
+		(pin "14"
+			(uuid "2de4eb50-46f8-421d-bca3-1f8475388c76")
+		)
+		(pin "11"
+			(uuid "7ef60542-b265-40bb-abc1-8e11049f64c4")
+		)
+		(pin "10"
+			(uuid "894ef47a-5fe0-46d9-92c8-b38a1da52e7a")
+		)
+		(pin "2"
+			(uuid "c55cae0c-58da-4330-a481-d127c9cfd382")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "DS1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 97.79 172.72 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82330372-76ff-4a9a-8977-f0aed23c97e5")
+		(property "Reference" "SW8"
+			(at 97.79 175.006 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P1"
+			(at 97.79 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 97.79 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 97.79 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 97.79 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "d1a80f1a-eee1-45fe-8999-a468f16492a1")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5b")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d1")
+		)
+		(pin "4"
+			(uuid "e9837152-f2f8-4056-85ad-4bb4eb006821")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW8")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 67.31 55.88 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "83f9c4cb-da2b-40f5-84ef-e77f76e47f37")
+		(property "Reference" "SW10"
+			(at 67.818 58.166 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RST"
+			(at 67.31 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 67.31 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 67.31 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 67.31 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "593aac61-33be-4692-9541-cb29ff57404e")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5c")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d2")
+		)
+		(pin "4"
+			(uuid "de85f93c-bc60-4633-abc3-1463692f8412")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW10")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 67.31 67.31 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "84d8dd48-46e3-4841-a5b5-f4a35fc2c52e")
+		(property "Reference" "#FLG01"
+			(at 67.31 65.405 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 65.532 63.754 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 67.31 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 67.31 67.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d51aba11-030b-4864-b78e-b4908344e2c4")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 193.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "94e5ad85-538c-457d-af7d-9eb9a22cb839")
+		(property "Reference" "R3"
+			(at 125.476 189.23 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 125.476 191.77 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 129.54 191.262 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 129.54 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0715a809-31a5-44f1-9d1c-5df3cbd3ecff")
+		)
+		(pin "2"
+			(uuid "470f4045-2adc-4d5d-bdbc-3ab7d2de3b61")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MCU_RaspberryPi_and_Boards:Pico")
+		(at 44.45 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7066c84-102f-432a-a663-ba9dca099d92")
+		(property "Reference" "U1"
+			(at 44.45 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Pico"
+			(at 44.45 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MCU_RaspberryPi_and_Boards:RPi_Pico_SMD_TH"
+			(at 44.45 91.44 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 44.45 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "35"
+			(uuid "2f78fb88-44cd-4486-9471-0811b92c63de")
+		)
+		(pin "27"
+			(uuid "6ec22286-dc04-45ed-a00b-f3803cc7ade1")
+		)
+		(pin "26"
+			(uuid "529d04c2-6505-483d-b377-81b7f758a34b")
+		)
+		(pin "33"
+			(uuid "c66e93b3-e855-4c9f-a191-c20d30e6fcaf")
+		)
+		(pin "8"
+			(uuid "063ff94d-da12-454f-bc7d-e2ced4f102f2")
+		)
+		(pin "4"
+			(uuid "ede2bc48-23d0-404f-a8e3-223d4fd799f5")
+		)
+		(pin "29"
+			(uuid "eac21f28-d1a8-4dda-9fa6-b0712c981ff3")
+		)
+		(pin "16"
+			(uuid "42d119ee-4089-4ce7-a42f-3eefb3d57ce0")
+		)
+		(pin "2"
+			(uuid "123460d2-8985-4ca2-8235-1d454c902cf7")
+		)
+		(pin "32"
+			(uuid "4f07c432-15a9-4e05-8015-1659522c9f36")
+		)
+		(pin "34"
+			(uuid "1990c6b7-51ab-406a-a212-50e220add4e8")
+		)
+		(pin "43"
+			(uuid "7e9708ed-aeaa-4716-9e96-73bf409ea871")
+		)
+		(pin "10"
+			(uuid "68261723-62c2-415e-b4cf-ac193d62d1e0")
+		)
+		(pin "38"
+			(uuid "237b4c15-aa43-4731-973a-4051b6366118")
+		)
+		(pin "31"
+			(uuid "d436f252-00e3-4984-8d6c-5e1a0b159b34")
+		)
+		(pin "6"
+			(uuid "c3880c56-0c99-45f7-9e2d-323e69bf911d")
+		)
+		(pin "17"
+			(uuid "8cfee7a0-da49-493b-9a47-61856778bbda")
+		)
+		(pin "28"
+			(uuid "3219bc45-dbbc-473d-9f6f-f5247611e3ae")
+		)
+		(pin "25"
+			(uuid "e27c24a8-9557-415f-8ed5-54bf48d40b87")
+		)
+		(pin "12"
+			(uuid "21fe8b89-b8fb-4132-8ef3-4282900e2465")
+		)
+		(pin "37"
+			(uuid "fa59d33e-3632-4761-9045-3d3c68077a69")
+		)
+		(pin "24"
+			(uuid "130c4487-cdaa-47f0-aae0-156af6796760")
+		)
+		(pin "30"
+			(uuid "3c6ad6b7-3d0f-4fe6-ae67-b9ea83aaaf84")
+		)
+		(pin "21"
+			(uuid "48d10873-3408-4b6e-b44c-50f12f047f8c")
+		)
+		(pin "42"
+			(uuid "59b77852-e892-4761-a9be-2a18af78b6b2")
+		)
+		(pin "9"
+			(uuid "d3d45295-5750-49e0-94c4-42a773818a83")
+		)
+		(pin "19"
+			(uuid "84e3518a-604a-4eb2-a83d-96f1a31a7a78")
+		)
+		(pin "5"
+			(uuid "f9843d72-1f43-4c73-8da5-aaee4f354e67")
+		)
+		(pin "41"
+			(uuid "dc78450f-5107-407e-b451-f742d0e612f0")
+		)
+		(pin "40"
+			(uuid "7f759bd6-9c1f-42cf-ba31-780624bfae13")
+		)
+		(pin "36"
+			(uuid "4844fc20-5858-443b-8b40-c5408ca4dc70")
+		)
+		(pin "1"
+			(uuid "976fc29c-7108-4eb4-b60a-41057bc415d0")
+		)
+		(pin "22"
+			(uuid "6dc3104f-fd3e-4581-89ad-c02a258f6eb8")
+		)
+		(pin "20"
+			(uuid "056a0a4b-aba9-4891-b031-842d1a13c9d3")
+		)
+		(pin "39"
+			(uuid "d5bd5751-05d8-4487-a051-a67a40142178")
+		)
+		(pin "23"
+			(uuid "397768c0-4ec4-4625-ac19-9effc36e374f")
+		)
+		(pin "7"
+			(uuid "a47d6628-c1b2-4082-b326-8825ddd90f5e")
+		)
+		(pin "15"
+			(uuid "b643aca6-922a-4f32-a35a-7c27f9075079")
+		)
+		(pin "18"
+			(uuid "a0050b70-2bf2-4bc7-8d3e-1e024ef183e8")
+		)
+		(pin "13"
+			(uuid "0b588d7c-de0c-45f0-984f-5cee5b56fe62")
+		)
+		(pin "3"
+			(uuid "75fa936b-2e37-42fc-a0da-456a7b6c9e52")
+		)
+		(pin "11"
+			(uuid "aac5cd79-82d1-4e9f-a69d-49f831d02142")
+		)
+		(pin "14"
+			(uuid "453b366c-0214-40d9-ab0e-a26486a7b9a3")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 138.43 157.48 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a79a7a3b-3199-4e23-816e-27790dce9992")
+		(property "Reference" "SW7"
+			(at 138.938 159.766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Set"
+			(at 138.43 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 138.43 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 138.43 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "b84622c4-fb9e-45c9-9ec8-3967704093a9")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5d")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d3")
+		)
+		(pin "4"
+			(uuid "f3086627-0b14-4c48-8cfd-50f566ad069f")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW7")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 74.93 191.77 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aa1d56e8-3b73-4b75-8abe-01879cb90ad9")
+		(property "Reference" "SW4"
+			(at 75.438 193.294 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Shuffle"
+			(at 75.438 195.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 74.93 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 74.93 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "25e91bcf-4f94-4133-9eff-c331723e2af8")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5e")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d4")
+		)
+		(pin "4"
+			(uuid "61967797-0c18-4c28-b516-8b374c6d4890")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW4")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 111.76 170.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aaf410db-359c-41ec-b22f-d2643378b7be")
+		(property "Reference" "SW5"
+			(at 111.76 165.354 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P2"
+			(at 110.236 167.386 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 111.76 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 111.76 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 111.76 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eee")
+		)
+		(pin "1"
+			(uuid "334dcbf7-ed7c-4801-8ce1-2b582c4ea910")
+		)
+		(pin "2"
+			(uuid "8d9e3690-321f-478c-a4a9-8c2b8a993ced")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f14c")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 116.84 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b54dd006-4b62-4ca7-9e9c-85cb69442cb4")
+		(property "Reference" "D2"
+			(at 114.554 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 114.554 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 116.84 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 116.84 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d5a3cf30-5a8c-447a-9048-9d99c8fd55ba")
+		)
+		(pin "2"
+			(uuid "f28f50e1-a55a-458b-bb65-78bce210f3a1")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 113.03 157.48 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9d3af77-7c01-4cf0-a3d8-a0ae380cdce7")
+		(property "Reference" "SW5"
+			(at 113.538 159.766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P2"
+			(at 113.03 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 113.03 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 113.03 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 113.03 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "67535214-2d86-4919-a30c-0e562d2c2d7b")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a5f")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d5")
+		)
+		(pin "4"
+			(uuid "f1040790-d661-4961-a476-dc74038302a5")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW5")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 27.94 184.15 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c89d8209-9655-48b0-8e14-9fbd0e697087")
+		(property "Reference" "SW1"
+			(at 27.94 176.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Prev"
+			(at 27.94 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 27.94 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 27.94 179.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 27.94 184.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405eef")
+		)
+		(pin "1"
+			(uuid "5df5ff38-27ae-48ed-87eb-c457dab13d9b")
+		)
+		(pin "2"
+			(uuid "c498c8bc-c2e5-415c-8d0f-a00af79ad7cf")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f14d")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 101.6 193.04 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ccf9cda8-e3f6-4489-bb65-d9b13ae637ac")
+		(property "Reference" "R1"
+			(at 97.536 189.484 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1K"
+			(at 97.536 192.024 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 101.6 191.262 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 101.6 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "35e0cccf-26bc-4979-a439-53a591be40ec")
+		)
+		(pin "2"
+			(uuid "9033dcb3-360b-43d5-83a7-65c3240da06b")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 101.6 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d93857fb-34d9-4cb5-97d7-7161df0f2491")
+		(property "Reference" "D1"
+			(at 100.076 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 100.076 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 101.6 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "699f0bf4-4c2a-4012-a55c-9560fb11beab")
+		)
+		(pin "1"
+			(uuid "9c6f6afc-ca9b-44b5-8601-3c716cc5268f")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer")
+		(at 72.39 154.94 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d972be43-cafc-4ea3-8e0f-b2a8de26c13a")
+		(property "Reference" "RV1"
+			(at 74.93 153.6699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10K POT"
+			(at 74.93 156.2099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_ACP_CA9-V10_Vertical"
+			(at 72.39 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 72.39 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Potentiometer"
+			(at 72.39 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "72fdd717-71a2-4a96-be47-0d4ed2f87ba0")
+		)
+		(pin "3"
+			(uuid "fee47d05-fa0f-44d1-a682-c6c5b919b726")
+		)
+		(pin "2"
+			(uuid "d81c3a23-b415-4f77-9ce7-a2495967be42")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "RV1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 143.51 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dd54d37b-8d9c-49e7-9f2e-653eee53adc5")
+		(property "Reference" "D4"
+			(at 141.478 177.038 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 141.478 179.578 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 143.51 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 143.51 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 143.51 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d3d25ed0-417e-4e9a-a40b-7c4ff7be7dec")
+		)
+		(pin "1"
+			(uuid "8c175da6-3645-439c-b83c-8a98465eece4")
+		)
+		(instances
+			(project ""
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 44.45 191.77 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e2f61440-990c-4dc8-98db-7767d84152cd")
+		(property "Reference" "SW9"
+			(at 44.958 193.294 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Play/Pause"
+			(at 44.958 195.834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 44.45 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 44.45 186.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 44.45 191.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "8a102fb8-8b5c-46ed-b27a-bef26858eea1")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a60")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d6")
+		)
+		(pin "4"
+			(uuid "bd9890a0-3f24-44ee-a3d9-aaf4c8ac0b0c")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW9")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 125.73 170.18 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f665bfe3-ea86-428d-a803-b8d84164ecfe")
+		(property "Reference" "SW6"
+			(at 126.238 171.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P3"
+			(at 125.73 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 125.73 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 125.73 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 125.73 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "206559a5-b51c-4d8f-9637-c3380abf89a5")
+		)
+		(pin "1"
+			(uuid "ceacd338-0533-42a4-b6c0-91e1aac36a61")
+		)
+		(pin "2"
+			(uuid "ac293e78-bc66-4354-8260-c837110d26d7")
+		)
+		(pin "4"
+			(uuid "ad334a2b-7821-495e-b5b9-a4e8bee5db88")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW6")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push_Dual_x2")
+		(at 138.43 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fbbbfa2c-9769-4e54-8297-bf6a8ba5cde6")
+		(property "Reference" "SW7"
+			(at 138.43 166.624 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Set"
+			(at 136.398 169.164 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_THT:SW_PUSH_6mm_H5mm"
+			(at 138.43 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 166.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Push button switch, generic, separate symbols, four pins"
+			(at 138.43 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3101cb98-5998-4303-a2e0-1c34e6405ef0")
+		)
+		(pin "1"
+			(uuid "c4d3f6bb-6758-4f45-9118-072e1b10bae4")
+		)
+		(pin "2"
+			(uuid "6881c89f-4e89-43f5-93cd-fd23ed6bf8e9")
+		)
+		(pin "4"
+			(uuid "b5a9091a-144b-4290-b84b-b067e880f14e")
+		)
+		(instances
+			(project "Spotify_PCB"
+				(path "/82c3ca60-3dba-45d8-bc37-2e9233ba8b95"
+					(reference "SW7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
