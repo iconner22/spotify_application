@@ -9,10 +9,10 @@ LCD_RS = 25
 LCD_E = 24
 LCD_DATA_PINS = [23,17,21,22]
 # Global Variables to setup for spotify
-CLIENT_ID = '39352de2dd8b4d8f96f0a14f6ceaff12'
-CLIENT_SECRET = 'ae9eb06983754f8a903b5dbb5fd97ea9'
+CLIENT_ID = ''
+CLIENT_SECRET = ''
 REDIRECT_URI = 'http://localhost:8888/callback'
-USERNAME = 'ian.g.conner'
+USERNAME = ''
 SCOPES = ["user-modify-playback-state", "user-read-playback-state"]
 DEVICE_ID = 'c435ef402b69ca12f231b2933049362d0e34a368'
 lcd = CharLCD(pin_rs = LCD_RS, pin_rw = None, pin_e = LCD_E, pins_data = LCD_DATA_PINS, numbering_mode = GPIO.BCM, cols = 16, rows = 2, dotsize = 8, auto_linebreaks = False,)
